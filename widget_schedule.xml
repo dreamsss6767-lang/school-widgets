@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#17191D">
+    <TextView android:id="@+id/widget_day" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="TODAY" android:textColor="#A7ABB4" android:textSize="11sp" android:letterSpacing="0.12" />
+    <TextView android:id="@+id/widget_current" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Добавь расписание" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:paddingTop="8dp" />
+    <TextView android:id="@+id/widget_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Поделись фото расписания с приложением" android:textColor="#B8BBC3" android:textSize="13sp" android:paddingTop="6dp" />
+    <TextView android:id="@+id/widget_list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:textColor="#E6E7EB" android:textSize="12sp" android:paddingTop="12dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SCHOOL WIDGET  ·  нажми, чтобы открыть" android:textColor="#777D88" android:textSize="9sp" />
+</LinearLayout>
